@@ -1,0 +1,1322 @@
+{
+  "name": "KicksBall • 214 ช่อง | เว็บ",
+  "author": "คลังทีวีส่วนตัว",
+  "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Soccer%20ball/3D/soccer_ball_3d.png",
+  "info": "หน้ารับชมจาก KicksBall • 27 ธ.ค. 2569 • บางช่องอาจต้องกดเล่นหรือยืนยันในหน้าเว็บ",
+  "groups": [
+    {
+      "name": "ข่าว",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite%20antenna/3D/satellite_antenna_3d.png",
+      "stations": [
+        {
+          "name": "ABC News Live",
+          "url": "https://kicksball.com/tv/abc-news-live-740",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1774368084.png"
+        },
+        {
+          "name": "Al Jazeera English HD",
+          "url": "https://kicksball.com/tv/al-jazeera-english-hd-552",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1730731551.png"
+        },
+        {
+          "name": "Arirang",
+          "url": "https://kicksball.com/tv/arirang-584",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1739186052.png"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://kicksball.com/tv/bbc-news-296",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705785324.png"
+        },
+        {
+          "name": "Bloomberg Television",
+          "url": "https://kicksball.com/tv/bloomberg-television-297",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705785346.png"
+        },
+        {
+          "name": "CGTN",
+          "url": "https://kicksball.com/tv/cgtn-550",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1730731019.png"
+        },
+        {
+          "name": "CNA",
+          "url": "https://kicksball.com/tv/cna-551",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1730731242.png"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://kicksball.com/tv/cnbc-410",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719802797.png"
+        },
+        {
+          "name": "CNN",
+          "url": "https://kicksball.com/tv/cnn-298",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705785357.png"
+        },
+        {
+          "name": "DW English",
+          "url": "https://kicksball.com/tv/dw-english-589",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1741548645.png"
+        },
+        {
+          "name": "Euro News",
+          "url": "https://kicksball.com/tv/euro-news-561",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731890666.png"
+        },
+        {
+          "name": "France 24",
+          "url": "https://kicksball.com/tv/france-24-558",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731889662.png"
+        },
+        {
+          "name": "NHK WORLD-JAPAN",
+          "url": "https://kicksball.com/tv/nhk-world-japan-559",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731890206.png"
+        },
+        {
+          "name": "Sky Sports News | UK",
+          "url": "https://kicksball.com/tv/sky-sports-news-uk-377",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1715648168.png"
+        },
+        {
+          "name": "TOP NEWS",
+          "url": "https://kicksball.com/tv/top-news-592",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1742428070.png"
+        }
+      ]
+    },
+    {
+      "name": "บันเทิง",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Popcorn/3D/popcorn_3d.png",
+      "stations": [
+        {
+          "name": "AMC | USA",
+          "url": "https://kicksball.com/tv/amc-usa-386",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1716339097.png"
+        },
+        {
+          "name": "AXN HD",
+          "url": "https://kicksball.com/tv/axn-hd-413",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719897010.png"
+        },
+        {
+          "name": "Alure Channel",
+          "url": "https://kicksball.com/tv/alure-channel-554",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731057748.png"
+        },
+        {
+          "name": "AmarinTV HD",
+          "url": "https://kicksball.com/tv/amarintv-hd-287",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1704117706.png"
+        },
+        {
+          "name": "Asian Food Network",
+          "url": "https://kicksball.com/tv/asian-food-network-398",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1717696078.png"
+        },
+        {
+          "name": "Asian Hits",
+          "url": "https://kicksball.com/tv/asian-hits-281",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703829940.png"
+        },
+        {
+          "name": "Asian MOVIES 24/7",
+          "url": "https://kicksball.com/tv/asian-movies-247-813",
+          "embed": true,
+          "image": "https://images-r2.liveplayback.net/channels/e9ef2fb15f28205059e367c236c49128.png"
+        },
+        {
+          "name": "BBC Lifestyle",
+          "url": "https://kicksball.com/tv/bbc-lifestyle-527",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1727766790.png"
+        },
+        {
+          "name": "CCM",
+          "url": "https://kicksball.com/tv/ccm-411",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719803240.png"
+        },
+        {
+          "name": "CH8",
+          "url": "https://kicksball.com/tv/ch8-286",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1704117313.png"
+        },
+        {
+          "name": "CINEMAX",
+          "url": "https://kicksball.com/tv/cinemax-278",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703786799.png"
+        },
+        {
+          "name": "Fashion TV",
+          "url": "https://kicksball.com/tv/fashion-tv-557",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731888593.png"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://kicksball.com/tv/food-network-397",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1717696062.png"
+        },
+        {
+          "name": "GMM25",
+          "url": "https://kicksball.com/tv/gmm25-521",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725896937.png"
+        },
+        {
+          "name": "HBO",
+          "url": "https://kicksball.com/tv/hbo-274",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703686191.png"
+        },
+        {
+          "name": "HBO Family",
+          "url": "https://kicksball.com/tv/hbo-family-277",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703786776.png"
+        },
+        {
+          "name": "HBO Hits",
+          "url": "https://kicksball.com/tv/hbo-hits-276",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703786599.png"
+        },
+        {
+          "name": "HBO Signature",
+          "url": "https://kicksball.com/tv/hbo-signature-275",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703786305.png"
+        },
+        {
+          "name": "Hunan TV HD",
+          "url": "https://kicksball.com/tv/hunan-tv-hd-587",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1741273908.png"
+        },
+        {
+          "name": "K-Dramas",
+          "url": "https://kicksball.com/tv/k-dramas-811",
+          "embed": true,
+          "image": "https://images-r2.liveplayback.net/channels/fba97ba21d6667772085e64ec4ccd499.png"
+        },
+        {
+          "name": "KBS World HD",
+          "url": "https://kicksball.com/tv/kbs-world-hd-414",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719897483.png"
+        },
+        {
+          "name": "MONO29 Plus",
+          "url": "https://kicksball.com/tv/mono29-plus-280",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703787733.png"
+        },
+        {
+          "name": "MOVIES 24/7",
+          "url": "https://kicksball.com/tv/movies-247-812",
+          "embed": true,
+          "image": "https://images-r2.liveplayback.net/channels/7c678a3b9babb8f0c8a372bb764a2ec0.png"
+        },
+        {
+          "name": "MTV",
+          "url": "https://kicksball.com/tv/mtv-426",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1721687257.png"
+        },
+        {
+          "name": "Mono 29 Music station",
+          "url": "https://kicksball.com/tv/mono-29-music-station-593",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1742428538.png"
+        },
+        {
+          "name": "NBT 2 HD",
+          "url": "https://kicksball.com/tv/nbt-2-hd-513",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725895790.png"
+        },
+        {
+          "name": "Nation TV",
+          "url": "https://kicksball.com/tv/nation-tv-518",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725896561.png"
+        },
+        {
+          "name": "ROCK Action",
+          "url": "https://kicksball.com/tv/rock-action-402",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1718690264.png"
+        },
+        {
+          "name": "ROCK ENTERTAINMENT",
+          "url": "https://kicksball.com/tv/rock-entertainment-403",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1718690283.png"
+        },
+        {
+          "name": "RUSH Stories",
+          "url": "https://kicksball.com/tv/rush-stories-586",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1741273735.png"
+        },
+        {
+          "name": "Rock X Stream",
+          "url": "https://kicksball.com/tv/rock-x-stream-738",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1772989735.png"
+        },
+        {
+          "name": "Showtime",
+          "url": "https://kicksball.com/tv/showtime-731",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1770674151.png"
+        },
+        {
+          "name": "TLC",
+          "url": "https://kicksball.com/tv/tlc-396",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1717696038.png"
+        },
+        {
+          "name": "TNN",
+          "url": "https://kicksball.com/tv/tnn-516",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725896332.png"
+        },
+        {
+          "name": "Thai PBS",
+          "url": "https://kicksball.com/tv/thai-pbs-514",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725895931.png"
+        },
+        {
+          "name": "Thainess",
+          "url": "https://kicksball.com/tv/thainess-594",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1742428803.png"
+        },
+        {
+          "name": "True 4 U",
+          "url": "https://kicksball.com/tv/true-4-u-520",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725896844.png"
+        },
+        {
+          "name": "True Asian More",
+          "url": "https://kicksball.com/tv/true-asian-more-405",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719205850.png"
+        },
+        {
+          "name": "True Film 1",
+          "url": "https://kicksball.com/tv/true-film-1-418",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1720380229.png"
+        },
+        {
+          "name": "True Film 2",
+          "url": "https://kicksball.com/tv/true-film-2-420",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1720723122.png"
+        },
+        {
+          "name": "True Film Asia",
+          "url": "https://kicksball.com/tv/true-film-asia-404",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719205705.png"
+        },
+        {
+          "name": "True Movie Hits",
+          "url": "https://kicksball.com/tv/true-movie-hits-412",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719803882.png"
+        },
+        {
+          "name": "True Thai Film",
+          "url": "https://kicksball.com/tv/true-thai-film-307",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1706539896.png"
+        },
+        {
+          "name": "True X-Zyte",
+          "url": "https://kicksball.com/tv/true-x-zyte-407",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719206155.png"
+        },
+        {
+          "name": "Warner TV",
+          "url": "https://kicksball.com/tv/warner-tv-282",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703832225.png"
+        },
+        {
+          "name": "Workpoint TV",
+          "url": "https://kicksball.com/tv/workpoint-tv-519",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725896683.png"
+        },
+        {
+          "name": "Yunnan International",
+          "url": "https://kicksball.com/tv/yunnan-international-588",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1741274034.png"
+        },
+        {
+          "name": "tvN Asia",
+          "url": "https://kicksball.com/tv/tvn-asia-283",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1703833429.png"
+        },
+        {
+          "name": "มังกร",
+          "url": "https://kicksball.com/tv/%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-289",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705503765.png"
+        }
+      ]
+    },
+    {
+      "name": "การ์ตูนและเด็ก",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teddy%20bear/3D/teddy_bear_3d.png",
+      "stations": [
+        {
+          "name": "ANIPLUS Channel",
+          "url": "https://kicksball.com/tv/aniplus-channel-600",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1749743199.png"
+        },
+        {
+          "name": "Boomerang",
+          "url": "https://kicksball.com/tv/boomerang-291",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705504202.png"
+        },
+        {
+          "name": "CBeebies",
+          "url": "https://kicksball.com/tv/cbeebies-324",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1709573298.png"
+        },
+        {
+          "name": "Cartoon Network",
+          "url": "https://kicksball.com/tv/cartoon-network-314",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1708344243.png"
+        },
+        {
+          "name": "Disney Channel",
+          "url": "https://kicksball.com/tv/disney-channel-387",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1716361978.png"
+        },
+        {
+          "name": "Disney Junior",
+          "url": "https://kicksball.com/tv/disney-junior-388",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1716362497.png"
+        },
+        {
+          "name": "Disney XD",
+          "url": "https://kicksball.com/tv/disney-xd-389",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1716362753.png"
+        },
+        {
+          "name": "DreamWorks",
+          "url": "https://kicksball.com/tv/dreamworks-460",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1723200736.png"
+        },
+        {
+          "name": "Moonbug",
+          "url": "https://kicksball.com/tv/moonbug-427",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1721687729.png"
+        },
+        {
+          "name": "Nick Jr.",
+          "url": "https://kicksball.com/tv/nick-jr-316",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1708344362.png"
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "https://kicksball.com/tv/nickelodeon-315",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1708344306.png"
+        },
+        {
+          "name": "True Spark Play",
+          "url": "https://kicksball.com/tv/true-spark-play-421",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1720723541.png"
+        },
+        {
+          "name": "cartoonito",
+          "url": "https://kicksball.com/tv/cartoonito-285",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1704039063.png"
+        },
+        {
+          "name": "nicktoons | Germany",
+          "url": "https://kicksball.com/tv/nicktoons-germany-351",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1713282303.png"
+        }
+      ]
+    },
+    {
+      "name": "สารคดี",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20showing%20europe-africa/3D/globe_showing_europe-africa_3d.png",
+      "stations": [
+        {
+          "name": "Animal Show",
+          "url": "https://kicksball.com/tv/animal-show-294",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705537126.png"
+        },
+        {
+          "name": "BBC Earth",
+          "url": "https://kicksball.com/tv/bbc-earth-572",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1736064117.png"
+        },
+        {
+          "name": "DMAX",
+          "url": "https://kicksball.com/tv/dmax-360",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1714101765.png"
+        },
+        {
+          "name": "Discovery",
+          "url": "https://kicksball.com/tv/discovery-301",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1706112738.png"
+        },
+        {
+          "name": "Discovery Asia",
+          "url": "https://kicksball.com/tv/discovery-asia-302",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1706112755.png"
+        },
+        {
+          "name": "Foodiez Channel",
+          "url": "https://kicksball.com/tv/foodiez-channel-736",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1772460739.png"
+        },
+        {
+          "name": "History",
+          "url": "https://kicksball.com/tv/history-350",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1713231372.png"
+        },
+        {
+          "name": "Love Nature 4K",
+          "url": "https://kicksball.com/tv/love-nature-4k-533",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1729286214.png"
+        },
+        {
+          "name": "MySci",
+          "url": "https://kicksball.com/tv/mysci-293",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705536991.png"
+        },
+        {
+          "name": "National Geographic",
+          "url": "https://kicksball.com/tv/national-geographic-391",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1716366217.png"
+        },
+        {
+          "name": "RT Documentary",
+          "url": "https://kicksball.com/tv/rt-documentary-560",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731890461.png"
+        },
+        {
+          "name": "True Explore Sci",
+          "url": "https://kicksball.com/tv/true-explore-sci-493",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1724167268.png"
+        },
+        {
+          "name": "True Explore Wild",
+          "url": "https://kicksball.com/tv/true-explore-wild-491",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1724166218.png"
+        },
+        {
+          "name": "ทรู ปลูกปัญญา",
+          "url": "https://kicksball.com/tv/%E0%B8%97%E0%B8%A3%E0%B8%B9-%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2-591",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1742239916.png"
+        },
+        {
+          "name": "สำรวจโลก",
+          "url": "https://kicksball.com/tv/%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%82%E0%B8%A5%E0%B8%81-292",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1705536821.png"
+        }
+      ]
+    },
+    {
+      "name": "กีฬา",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png",
+      "stations": [
+        {
+          "name": "Arena Sport 10 Croatia",
+          "url": "https://kicksball.com/tv/arena-sport-10-croatia-806",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1791471775.png"
+        },
+        {
+          "name": "BT Sport 1 UK",
+          "url": "https://kicksball.com/tv/bt-sport-1-uk-65",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664577275.png"
+        },
+        {
+          "name": "BT Sport 2 UK",
+          "url": "https://kicksball.com/tv/bt-sport-2-uk-66",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664577284.png"
+        },
+        {
+          "name": "BT Sport 3 UK",
+          "url": "https://kicksball.com/tv/bt-sport-3-uk-67",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664577293.png"
+        },
+        {
+          "name": "BT Sport 4 UK",
+          "url": "https://kicksball.com/tv/bt-sport-4-uk-98",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1667415893.png"
+        },
+        {
+          "name": "CBS Sports Network [USA]",
+          "url": "https://kicksball.com/tv/cbs-sports-network-usa-255",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1697707418.png"
+        },
+        {
+          "name": "CTV 1",
+          "url": "https://kicksball.com/tv/ctv-1-794",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1789710624.png"
+        },
+        {
+          "name": "CTV 2",
+          "url": "https://kicksball.com/tv/ctv-2-795",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1789713078.png"
+        },
+        {
+          "name": "DAZN 1 Germany",
+          "url": "https://kicksball.com/tv/dazn-1-germany-160",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1679423986.png"
+        },
+        {
+          "name": "DAZN 1 | Spain",
+          "url": "https://kicksball.com/tv/dazn-1-spain-375",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1715571844.png"
+        },
+        {
+          "name": "DAZN 2 Germany",
+          "url": "https://kicksball.com/tv/dazn-2-germany-204",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1694286704.png"
+        },
+        {
+          "name": "DAZN 2 | Spain",
+          "url": "https://kicksball.com/tv/dazn-2-spain-376",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1715571857.png"
+        },
+        {
+          "name": "DAZN 3 | Spain",
+          "url": "https://kicksball.com/tv/dazn-3-spain-577",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1737512608.png"
+        },
+        {
+          "name": "DAZN 4 | Spain",
+          "url": "https://kicksball.com/tv/dazn-4-spain-578",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1737512619.png"
+        },
+        {
+          "name": "DAZN F1 (Spain)",
+          "url": "https://kicksball.com/tv/dazn-f1-spain-239",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1696279327.png"
+        },
+        {
+          "name": "DAZN Laliga",
+          "url": "https://kicksball.com/tv/dazn-laliga-335",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1711566401.png"
+        },
+        {
+          "name": "Digi Sport 2 Romania",
+          "url": "https://kicksball.com/tv/digi-sport-2-romania-118",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1667654703.png"
+        },
+        {
+          "name": "Eleven Pro League 1",
+          "url": "https://kicksball.com/tv/eleven-pro-league-1-455",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1722089133.png"
+        },
+        {
+          "name": "Eleven Sports 1 | Poland",
+          "url": "https://kicksball.com/tv/eleven-sports-1-poland-629",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755193750.png"
+        },
+        {
+          "name": "Eleven Sports 2 | Poland",
+          "url": "https://kicksball.com/tv/eleven-sports-2-poland-630",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755193861.png"
+        },
+        {
+          "name": "Eleven Sports 3 | Poland",
+          "url": "https://kicksball.com/tv/eleven-sports-3-poland-627",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755107581.png"
+        },
+        {
+          "name": "Eleven Sports 4 | Poland",
+          "url": "https://kicksball.com/tv/eleven-sports-4-poland-628",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755107660.png"
+        },
+        {
+          "name": "Eurosport",
+          "url": "https://kicksball.com/tv/eurosport-604",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1753040524.png"
+        },
+        {
+          "name": "Eurosport 1 | Spain",
+          "url": "https://kicksball.com/tv/eurosport-1-spain-332",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1711566124.png"
+        },
+        {
+          "name": "Eurosport 2 | Spain",
+          "url": "https://kicksball.com/tv/eurosport-2-spain-333",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1711566136.png"
+        },
+        {
+          "name": "F1TV",
+          "url": "https://kicksball.com/tv/f1tv-741",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1774759298.png"
+        },
+        {
+          "name": "FIFA Plus",
+          "url": "https://kicksball.com/tv/fifa-plus-583",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1739094315.png"
+        },
+        {
+          "name": "FOX Sports 1 USA",
+          "url": "https://kicksball.com/tv/fox-sports-1-usa-21",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664219664.png"
+        },
+        {
+          "name": "FOX Sports 2 USA",
+          "url": "https://kicksball.com/tv/fox-sports-2-usa-138",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1673668104.png"
+        },
+        {
+          "name": "Fight Sports",
+          "url": "https://kicksball.com/tv/fight-sports-317",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1708490904.png"
+        },
+        {
+          "name": "Golf Plus+",
+          "url": "https://kicksball.com/tv/golf-plus-71",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664801941.png"
+        },
+        {
+          "name": "HUB Sports 2",
+          "url": "https://kicksball.com/tv/hub-sports-2-510",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725050242.png"
+        },
+        {
+          "name": "L1Max",
+          "url": "https://kicksball.com/tv/l1max-490",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1723923355.png"
+        },
+        {
+          "name": "LFCTV",
+          "url": "https://kicksball.com/tv/lfctv-130",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1669940282.png"
+        },
+        {
+          "name": "LaLiga Hypermotion TV",
+          "url": "https://kicksball.com/tv/laliga-hypermotion-tv-399",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1718320056.png"
+        },
+        {
+          "name": "LaLiga Hypermotion TV 2",
+          "url": "https://kicksball.com/tv/laliga-hypermotion-tv-2-400",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1718320112.png"
+        },
+        {
+          "name": "LaLiga Hypermotion TV 3",
+          "url": "https://kicksball.com/tv/laliga-hypermotion-tv-3-401",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1718320120.png"
+        },
+        {
+          "name": "M+ LALIGA",
+          "url": "https://kicksball.com/tv/m-laliga-679",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1761504193.png"
+        },
+        {
+          "name": "M+ LALIGA 2",
+          "url": "https://kicksball.com/tv/m-laliga-2-680",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1761504242.png"
+        },
+        {
+          "name": "M+ LALIGA 3",
+          "url": "https://kicksball.com/tv/m-laliga-3-681",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1761504270.png"
+        },
+        {
+          "name": "M+ LALIGA 4",
+          "url": "https://kicksball.com/tv/m-laliga-4-682",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1761504285.png"
+        },
+        {
+          "name": "M+ LALIGA 5",
+          "url": "https://kicksball.com/tv/m-laliga-5-692",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1764756845.png"
+        },
+        {
+          "name": "M+ Vamos",
+          "url": "https://kicksball.com/tv/m-vamos-805",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1791132319.png"
+        },
+        {
+          "name": "MAX Sport 1 | Croatia",
+          "url": "https://kicksball.com/tv/max-sport-1-croatia-553",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731005824.png"
+        },
+        {
+          "name": "MCOT HD",
+          "url": "https://kicksball.com/tv/mcot-hd-133",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1671966260.png"
+        },
+        {
+          "name": "MLB",
+          "url": "https://kicksball.com/tv/mlb-232",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1695548172.png"
+        },
+        {
+          "name": "MONOMAX SPORTS TV",
+          "url": "https://kicksball.com/tv/monomax-sports-tv-279",
+          "embed": true,
+          "image": "https://images-r2.liveplayback.net/channels/c7adf51bb6f9f76cdfef315bc478ffed.png"
+        },
+        {
+          "name": "MUTV",
+          "url": "https://kicksball.com/tv/mutv-84",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1665106261.png"
+        },
+        {
+          "name": "Monomax 1",
+          "url": "https://kicksball.com/tv/monomax-1-606",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1753517049.png"
+        },
+        {
+          "name": "Monomax 2",
+          "url": "https://kicksball.com/tv/monomax-2-622",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755093093.png"
+        },
+        {
+          "name": "NBA TV",
+          "url": "https://kicksball.com/tv/nba-tv-61",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664532126.png"
+        },
+        {
+          "name": "NFL Network",
+          "url": "https://kicksball.com/tv/nfl-network-219",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1694909293.png"
+        },
+        {
+          "name": "PLAY SPORTS DP World Tour 570",
+          "url": "https://kicksball.com/tv/play-sports-dp-world-tour-570-810",
+          "embed": true,
+          "image": "https://images-r2.liveplayback.net/channels/2dfaace9840a6f83203e2d226f2a9ead.png"
+        },
+        {
+          "name": "PPTV",
+          "url": "https://kicksball.com/tv/pptv-37",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664499074.png"
+        },
+        {
+          "name": "PREMIER SPORTS 1 | UK",
+          "url": "https://kicksball.com/tv/premier-sports-1-uk-365",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1715565710.png"
+        },
+        {
+          "name": "Polsat Sport 1 | Poland",
+          "url": "https://kicksball.com/tv/polsat-sport-1-poland-423",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1721182604.png"
+        },
+        {
+          "name": "Polsat Sport 2 | Poland",
+          "url": "https://kicksball.com/tv/polsat-sport-2-poland-463",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1723569749.png"
+        },
+        {
+          "name": "Polsat Sport 3 | Poland",
+          "url": "https://kicksball.com/tv/polsat-sport-3-poland-459",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1722964013.png"
+        },
+        {
+          "name": "Polsat Sport Premium 1 | Poland",
+          "url": "https://kicksball.com/tv/polsat-sport-premium-1-poland-425",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1721584784.png"
+        },
+        {
+          "name": "Polsat Sport Premium 2 | Poland",
+          "url": "https://kicksball.com/tv/polsat-sport-premium-2-poland-498",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1724779203.png"
+        },
+        {
+          "name": "Real Madrid TV",
+          "url": "https://kicksball.com/tv/real-madrid-tv-632",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1755295527.png"
+        },
+        {
+          "name": "Red Bull TV",
+          "url": "https://kicksball.com/tv/red-bull-tv-334",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1711566263.png"
+        },
+        {
+          "name": "SPL01",
+          "url": "https://kicksball.com/tv/spl01-524",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1726225121.png"
+        },
+        {
+          "name": "SPL02",
+          "url": "https://kicksball.com/tv/spl02-525",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1726225130.png"
+        },
+        {
+          "name": "SPORTDIGITAL FUSSBALL",
+          "url": "https://kicksball.com/tv/sportdigital-fussball-18",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664202734.png"
+        },
+        {
+          "name": "SPOTV",
+          "url": "https://kicksball.com/tv/spotv-59",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664529562.png"
+        },
+        {
+          "name": "SPOTV 2",
+          "url": "https://kicksball.com/tv/spotv-2-60",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664529575.png"
+        },
+        {
+          "name": "Sky Sports F1 | UK",
+          "url": "https://kicksball.com/tv/sky-sports-f1-uk-346",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1712888821.png"
+        },
+        {
+          "name": "Sky Sports+",
+          "url": "https://kicksball.com/tv/sky-sports-523",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1725980915.png"
+        },
+        {
+          "name": "Sport TV +",
+          "url": "https://kicksball.com/tv/sport-tv-575",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1736239662.png"
+        },
+        {
+          "name": "Sport TV 1",
+          "url": "https://kicksball.com/tv/sport-tv-1-2",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1663979709.png"
+        },
+        {
+          "name": "Sport TV 2",
+          "url": "https://kicksball.com/tv/sport-tv-2-3",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1663979801.png"
+        },
+        {
+          "name": "Sport TV 3",
+          "url": "https://kicksball.com/tv/sport-tv-3-5",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1663980327.png"
+        },
+        {
+          "name": "Sport TV 4",
+          "url": "https://kicksball.com/tv/sport-tv-4-11",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664041351.png"
+        },
+        {
+          "name": "Sport TV 5",
+          "url": "https://kicksball.com/tv/sport-tv-5-13",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664125991.png"
+        },
+        {
+          "name": "Sport TV 6",
+          "url": "https://kicksball.com/tv/sport-tv-6-573",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1736239304.png"
+        },
+        {
+          "name": "Sport TV 7",
+          "url": "https://kicksball.com/tv/sport-tv-7-574",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1736239646.png"
+        },
+        {
+          "name": "T Sports 7",
+          "url": "https://kicksball.com/tv/t-sports-7-135",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1673134276.png"
+        },
+        {
+          "name": "TBS",
+          "url": "https://kicksball.com/tv/tbs-807",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1791580975.png"
+        },
+        {
+          "name": "TNT USA",
+          "url": "https://kicksball.com/tv/tnt-usa-205",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1694456079.png"
+        },
+        {
+          "name": "TUDN USA",
+          "url": "https://kicksball.com/tv/tudn-usa-182",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1689987703.png"
+        },
+        {
+          "name": "TV OKEY | Malaysia",
+          "url": "https://kicksball.com/tv/tv-okey-malaysia-408",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1719438426.png"
+        },
+        {
+          "name": "TV3 Cat",
+          "url": "https://kicksball.com/tv/tv3-cat-808",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1792888714.png"
+        },
+        {
+          "name": "True 4K",
+          "url": "https://kicksball.com/tv/true-4k-576",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1736811193.png"
+        },
+        {
+          "name": "True Ball Thai 9",
+          "url": "https://kicksball.com/tv/true-ball-thai-9-468",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1723660123.png"
+        },
+        {
+          "name": "True Premier Football 3",
+          "url": "https://kicksball.com/tv/true-premier-football-3-40",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664499681.png"
+        },
+        {
+          "name": "True Premier Football 4",
+          "url": "https://kicksball.com/tv/true-premier-football-4-41",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664499692.png"
+        },
+        {
+          "name": "True Premier Football 5",
+          "url": "https://kicksball.com/tv/true-premier-football-5-42",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664499700.png"
+        },
+        {
+          "name": "True Tennis",
+          "url": "https://kicksball.com/tv/true-tennis-394",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1717257614.png"
+        },
+        {
+          "name": "TyC Sports Internacional",
+          "url": "https://kicksball.com/tv/tyc-sports-internacional-270",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1699121407.png"
+        },
+        {
+          "name": "UFC Fight Pass",
+          "url": "https://kicksball.com/tv/ufc-fight-pass-556",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1731847474.png"
+        },
+        {
+          "name": "UNIVERSO [USA]",
+          "url": "https://kicksball.com/tv/universo-usa-268",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1698455515.png"
+        },
+        {
+          "name": "Unbeaten",
+          "url": "https://kicksball.com/tv/unbeaten-288",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1704685964.png"
+        },
+        {
+          "name": "Volleyball 1",
+          "url": "https://kicksball.com/tv/volleyball-1-528",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1728462430.png"
+        },
+        {
+          "name": "Volleyball 2",
+          "url": "https://kicksball.com/tv/volleyball-2-529",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1728462447.png"
+        },
+        {
+          "name": "Volleyball 3",
+          "url": "https://kicksball.com/tv/volleyball-3-530",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1728462457.png"
+        },
+        {
+          "name": "Volleyball 4",
+          "url": "https://kicksball.com/tv/volleyball-4-531",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1728462466.png"
+        },
+        {
+          "name": "Volleyball 5",
+          "url": "https://kicksball.com/tv/volleyball-5-532",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1728462475.png"
+        },
+        {
+          "name": "W-Sport",
+          "url": "https://kicksball.com/tv/w-sport-605",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1753040687.png"
+        },
+        {
+          "name": "WTGL",
+          "url": "https://kicksball.com/tv/wtgl-809",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1794148594.png"
+        },
+        {
+          "name": "beIN Sports 10 Max",
+          "url": "https://kicksball.com/tv/bein-sports-10-max-567",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733602113.png"
+        },
+        {
+          "name": "beIN Sports 3 France",
+          "url": "https://kicksball.com/tv/bein-sports-3-france-562",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733600709.png"
+        },
+        {
+          "name": "beIN Sports 4 Max",
+          "url": "https://kicksball.com/tv/bein-sports-4-max-563",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733601219.png"
+        },
+        {
+          "name": "beIN Sports 7 Max",
+          "url": "https://kicksball.com/tv/bein-sports-7-max-564",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733601777.png"
+        },
+        {
+          "name": "beIN Sports 8 Max",
+          "url": "https://kicksball.com/tv/bein-sports-8-max-565",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733602058.png"
+        },
+        {
+          "name": "beIN Sports 9 Max",
+          "url": "https://kicksball.com/tv/bein-sports-9-max-566",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1733602083.png"
+        },
+        {
+          "name": "one31",
+          "url": "https://kicksball.com/tv/one31-170",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1683394005.png"
+        },
+        {
+          "name": "truesports 1",
+          "url": "https://kicksball.com/tv/truesports-1-74",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664802455.png"
+        },
+        {
+          "name": "truesports 2",
+          "url": "https://kicksball.com/tv/truesports-2-43",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664499966.png"
+        },
+        {
+          "name": "truesports 3",
+          "url": "https://kicksball.com/tv/truesports-3-76",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664802480.png"
+        },
+        {
+          "name": "truesports 4",
+          "url": "https://kicksball.com/tv/truesports-4-395",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1717396131.png"
+        },
+        {
+          "name": "truesports 5",
+          "url": "https://kicksball.com/tv/truesports-5-78",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664847910.png"
+        },
+        {
+          "name": "truesports 7",
+          "url": "https://kicksball.com/tv/truesports-7-79",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664847921.png"
+        },
+        {
+          "name": "ช่อง 3",
+          "url": "https://kicksball.com/tv/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87-3-177",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1685812254.png"
+        },
+        {
+          "name": "ช่อง 5",
+          "url": "https://kicksball.com/tv/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87-5-63",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664574997.png"
+        },
+        {
+          "name": "ช่อง 7",
+          "url": "https://kicksball.com/tv/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87-7-181",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1688059473.png"
+        },
+        {
+          "name": "ทรูไอดี สปอร์ต",
+          "url": "https://kicksball.com/tv/%E0%B8%97%E0%B8%A3%E0%B8%B9%E0%B9%84%E0%B8%AD%E0%B8%94%E0%B8%B5-%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95-597",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1743311087.png"
+        },
+        {
+          "name": "บีอินสปอตส์ 1",
+          "url": "https://kicksball.com/tv/%E0%B8%9A%E0%B8%B5%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%95%E0%B8%AA%E0%B9%8C-1-44",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1664500365.png"
+        },
+        {
+          "name": "บีอินสปอตส์ 2",
+          "url": "https://kicksball.com/tv/%E0%B8%9A%E0%B8%B5%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%95%E0%B8%AA%E0%B9%8C-2-188",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1690843424.png"
+        },
+        {
+          "name": "บีอินสปอตส์ 3",
+          "url": "https://kicksball.com/tv/%E0%B8%9A%E0%B8%B5%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B8%9B%E0%B8%AD%E0%B8%95%E0%B8%AA%E0%B9%8C-3-6",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1663980670.png"
+        },
+        {
+          "name": "ไทยรัฐทีวี",
+          "url": "https://kicksball.com/tv/%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5-179",
+          "embed": true,
+          "image": "https://liveplayback.net/uploads/1686800227.png"
+        }
+      ]
+    }
+  ]
+}
